@@ -1,0 +1,10 @@
+data/
+wandb/
+checkpoints/
+models/checkpoints/
+models/shape_predictor_68_face_landmarks.dat
+.git/
+.idea/
+__pycache__/
+*.pyc
+*.pth
